@@ -1,0 +1,22 @@
+def call():
+    m=float(input('Enter the no.1 for gcd: '))
+    n=float(input('Enter the no.2 for gcd: '))
+    while True:
+        c = m%n
+        while m%n != 0:
+            m,n=n,m%n
+            continue
+        else:
+            print (n)
+            break
+call()
+        
+def maths():
+    import math
+    m=int(input('Enter the no.1 for gcd: '))
+    n=int(input('Enter the no.2 for gcd: '))
+    a = math.gcd(m,n)
+    print (a)
+ 
+ 
+maths()    
